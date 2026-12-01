@@ -11,8 +11,8 @@ def test_p1_input(lazy_datadir):
 
 def test_p2_example(lazy_datadir):
     input = (lazy_datadir/ "p1_example.txt").read_text()
-    assert solution(input, True) == 193050
+    assert solution(input, least_common=True) == 193050
 
 def test_p2_input(lazy_datadir):
     input = (lazy_datadir/ "p1_input.txt").read_text()
-    assert solution(input, True) == 65444400
+    assert solution(input, least_common=True) == 65444400
