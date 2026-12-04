@@ -2,7 +2,7 @@ from textwrap import wrap
 
 
 def solution(input: str) -> int:
-    lines = [line.rstrip("\n") for line in input.splitlines()]
+    lines = [line for line in input.splitlines()]
 
     total = 0
     for line in lines:
