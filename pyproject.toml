@@ -8,6 +8,7 @@ dependencies = [
     "pytest>=9.2.0",
     "pytest-datadir>=1.9.0",
     "ruff>=0.17.6",
+    "sympy>=1.14.0",
 ]
 [tool.pytest.ini_options]
 pythonpath = [
